@@ -1,6 +1,6 @@
 # JMVS: Java Molecular Visualisation System
 
-A [RasMol](http://www.openrasmol.org/)-like 3D viewer for macromolecular structures, for macOS, Windows and Linux.
+A RasMol-like 3D viewer for macromolecular structures, for macOS, Windows and Linux.
 Open a PDBx/mmCIF file, then rotate it, show it as balls, sticks, ribbons or cartoon, wrap it in a molecular surface, and
 colour it by element, chain, residue, secondary structure, B-factor or AlphaFold confidence. Open a cryo-EM density map
 with it to see how the model fits.
